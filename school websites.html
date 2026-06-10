@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="icon" type="image/x-icon" href="/images/download.png">
+    <style>
+    body {
+      background: #ccc;
+      display: block;
+      height: 100vh;
+    }
+
+    
+       h1 {
+      font-size: 20px;
+      color: #2c3e50;
+      margin-bottom: 0;
+      text-align: center;
+      margin: 0;
+
+    }
+
+    h1 span {
+      color: #e74c3c;
+    }
+
+    .School ul {
+       display:flex;
+    align-items:center;
+    justify-content:space-between;
+    list-style:none;
+    flex-wrap:wrap;
+    }
+
+    .School ul li a {
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .School ul li a:hover {
+      color: #e74c3c;
+      transform: scale(1.1);
+    }
+
+    #schoolbtn{
+        color: white;
+        background-color: rgb(212, 94, 94);
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        margin: 0;
+    }
+     #schoolbtn:hover {
+      background-color: #55413f;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    #schoolbtn:active {
+      transform: translateY(1px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    
+    
+    p {
+      text-align: center;      
+      font-size: 1.5em;    
+      color: #2c3e50;      
+      margin-top: 20px;    
+    }
+    .about #us{
+       width: 110%;
+    }
+    .about #p{
+      width: 100%;
+    }
+   .teachers {
+      padding: 80px 10%;
+      text-align: center;
+      margin: 0PX;
+     }
+
+    .teachers h1 {
+      font-size: 3rem;
+      margin-bottom: 50px;
+      color: #222;
+      font-weight: 700;
+     }
+
+    .teachers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin: 0px;
+     }
+
+    .teacher-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+     }
+
+    .teacher-card:hover {
+      transform: translateY(-8px);  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+     }
+
+    .teacher-card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+     }
+
+    .teacher-card p {
+      padding: 20px;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #333;
+     }
+
+
+    .teachers h1 {
+    color: black;
+     }
+
+     .teacher-card {
+     background: #1a1a1a;
+    }
+
+     .teacher-card p {
+     color: white;
+     }
+     .hero p:first-child{
+    font-size:60px;
+    color:rgb(14, 13, 13);
+     }
+     .hero{
+    text-align:center;
+    padding:100px 10%;
+   
+     }
+     .about #us{
+      font-size: 3rem;
+      margin-bottom: 50px;
+      color: #222;
+      font-weight: 700;
+     }
+     .instruments h1{
+      font-size: 3rem;
+      margin-bottom: 50px;
+      color: #222;
+      font-weight: 700;
+     }
+     
+     .campus h1{
+      font-size: 3rem;
+      margin-bottom: 50px;
+      color: #222;
+      font-weight: 700;
+     }
+      .slide-container {
+  position: relative;
+  width: 90%;
+  max-width: 1000px;
+  height: 550px;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.slide-container div {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+.slide-container div.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.slide-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+  transform: scale(1);
+  transition: transform 6s ease;
+}
+
+/* Subtle zoom effect on active slide */
+.slide-container div.active img {
+  transform: scale(1.08);
+}
+
+/* Dark overlay for a cinematic look */
+.slide-container div::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.25)
+  );
+  border-radius: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .slide-container {
+    height: 350px;
+    width: 95%;
+  }
+}
+.Application {
+  background-color: #f4f6f9;
+  max-width: 450px;
+  margin: 4rem auto;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.Application h1 {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2.2rem;
+}
+
+.Application form div {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Targeting individual input containers */
+.Application form div > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin: 0;
+}
+
+.Application label {
+  font-weight: 600;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+/* Clean, unified input styles removal of <br> side effects */
+.Application input, 
+.Application textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: white;
+  transition: border-color 0.3s;
+}
+
+.Application input:focus, 
+.Application textarea:focus {
+  outline: none;
+  border-color: #ff4a5a;
+}
+
+.Application textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.Application button {
+  background-color: #1a1a2e;
+  color: white;
+  border: none;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s;
+}
+
+.Application button:hover {
+  background-color: #ff4a5a;
+  }
+form{
+      background: rgb(148, 148, 148);
+      padding: 30px;
+      width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      align-items: center;
+      max-width: 430pxpx;
+        }
+div{
+      margin-bottom: 15px;
+        }
+
+label{
+        font-weight: bold;
+        color: #444;
+        }
+
+        input,
+        textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea{
+            resize: none;
+            height: 100px;
+        }
+
+        input:focus,
+        textarea:focus{
+            border-color: #007BFF;
+            outline: none;
+        }
+        
+        button{
+            padding: 12px;
+            background: #e62d2d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #464544;
+        }
+        
+        .getintouch h1{
+           font-size: 3rem;
+           margin-bottom: 50px;
+           color: #222;
+           font-weight: 700;
+        }
+        
+        .class-section h2{
+       font-size: 3rem;
+       margin-bottom: 50px;
+       color: #222;
+       font-weight: 700;
+     }
+          .contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.3s ease;
+    background: #fafafa;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #4f46e5;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.contact-form button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+.contact-form button:active {
+    transform: translateY(0);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #999;
+}
+    </style>
+</head>
+<body>
+    <div>
+        <div class="School">  
+          <ul>
+            <h1><b>Music<span>School</span></b></h1>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about us">About us</a></li>
+            <li><a href="#insturments">Instruments</a></li>
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#our teachers">Our Teachers</a></li>
+            <li><a href="#campus">Campus</a></li>
+            <button id="schoolbtn">Register</button>
+          </ul>
+        </div>
+    </div>
+    <div class="hero">
+    <p><b>Music Education</b></p>
+    <p><b>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit impedit laborum vero exercitationem consequuntur voluptatum alias deserunt perspiciatis ea, hic eveniet delectus voluptatibus ex doloremque eius aperiam voluptas id quasi?</b></p>
+    </div>
+
+    <section class="about" id="about">
+      <div class="about-text">
+        <div>
+          <img src="/images/download (8).jpg">
+        </div>
+        <div id="us">
+          <p><b>About Us</b></p>
+        </div>
+       <div id="p">
+        <p><b>Lorem ipsum dolor sit, amet </b></p>
+      </div>
+       <div>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati reprehenderit facere illum consequatur cumque ipsam unde, esse tenetur! Eligendi necessitatibus ea fugit aliquam. Et dolores impedit, nostrum praesentium recusandae minus?
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto maiores corrupti suscipit ducimus iure, ab mollitia nesciunt, aliquid placeat dolore rerum! Quam asperiores obcaecati veniam eius! Modi sequi unde molestias?
+        </p>
+       </div>
+      </div>
+    </section>                   
+    
+    <section class="instruments" id="instruments">
+      <h1><b>Instruments</b></h1>
+      <div class="instrument-div">
+
+        <div class="instument-img">
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p>
+        </div>
+
+      <div>
+        <p>1: Trumphet</p>
+        <img src="/images/trumphet.avif">
+      </div>
+      <div>
+        <p>2: Guitar</p>
+        <img src="/images/download (9).jpg">
+      </div>
+      <div>
+        <p>3: Drums</p>
+        <img src="/images/picture-53.webp">
+      </div>
+      <div>
+        <p>4: Piano</p>
+        <img src="/images/piano.avif">
+      </div>
+      <div>
+        <p>5: Violin</p>
+        <img src="/images/vaiolin.avif">
+      </div>
+      </div>
+    </section>
+   <section class="classes-section">
+     <h2>Classes</h2>
+    
+    <div class="class-item">
+    <h3>- Private Lessons</h3>
+    <h4>Piano / Guitar / Saxophone / Drum</h4>
+
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+
+    <ul class="pricing-list">
+      <li>30 minutes - $50</li>
+      <li>45 minutes - $65</li>
+      <li>60 minutes - $80</li>
+    </ul>
+  </div>
+
+  <div class="class-item">
+    <h3>+ Group Classes  Ensembles</h3>
+  </div>
+
+  <div class="class-item">
+    <h3>+ Early Childhood</h3>
+  </div>
+
+  <div class="class-item">
+    <h3>+ Summer Programs</h3>
+  </div>
+
+  <div class="class-item">
+    <h3>+ Music Therapy</h3>
+  </div>
+</section>
+
+
+<section class="teachers">
+  <h1>Music Teachers</h1>
+
+  <div class="teachers-grid">
+    <div class="teacher-card">
+      <img src="/images/music teacher.jpeg" alt="Konstatin Krimmel">
+      <p>Konstatin Krimmel</p>
+    </div>
+
+    <div class="teacher-card">
+      <img src="/images/music teacher(2).jpg" alt="Imogen Cooper">
+      <p>Imogen Cooper</p>
+    </div>
+
+    <div class="teacher-card">
+      <img src="/images/lang-lang-new.jpg" alt="Lang Lang">
+      <p>Lang Lang</p>
+    </div>
+
+    <div class="teacher-card">
+      <img src="/images/download (10).jpg" alt="Paul Lewis">
+      <p>Paul Lewis</p>
+    </div>
+  </div>
+</section>
+<section class="campus">
+  <h1><b>Campus</b></h1>
+  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere magnam error hic nemo, ipsa labore explicabo nihil facilis .</p>
+  <div class="slide-container">
+    <div>
+      <img src="/images/campus.jpg">
+    </div>
+    <div>
+      <img src="/images/music lesson.jpg">
+    </div>
+    <div>
+      <img src="/images/images (11).jpg">
+    </div>
+    <div>
+      <img src="/images/music note.jpg">
+    </div>
+    <div>
+      <img src="/images/images (12).jpg">
+    </div>
+  </div>
+</section>
+<script>
+  const slides = document.querySelectorAll('.slide-container div');
+  let currentSlide = 0;
+
+  function showSlide(index) {
+    slides.forEach(slide => slide.classList.remove('active'));
+    slides[index].classList.add('active');
+  }
+
+  setInterval(() => {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  }, 3000); // Change image every 3 seconds
+</script>
+<section class="Application">
+  <h1><b>Online Application</b></h1>
+  <form >
+  <div>
+    <div>
+      <label for="name">Name</label> <br>
+      <input type="text" placeholder="enter your name">
+    </div>
+    <div>
+      <label for="phone">Phone</label> <br> 
+      <input type="number" placeholder="07*******456">
+    </div>
+    <div>
+      <label for="email">Email</label> <br> 
+      <input type="text" placeholder="********@gmail.com">
+    </div>
+    <div>
+      <label for="skill level">skill Level</label> <br> 
+      <input type="text" placeholder="First Choice">
+    </div>
+    <div>
+      <label for="class">Which Class Are You Registaring For?</label> <br> 
+      <input type="text" placeholder="First Choice">
+    </div>
+    <div>
+      <label for="learning">Which Instrument Are Your Intrested in Learning?</label> <br>  
+      <input type="text" placeholder="First Choice">
+    </div>
+    <div>
+      <label for="">Questions/Comments</label> <br> <br>
+      <textarea placeholder="write what you think"></textarea>
+    </div>
+    <button>Submit</button>
+  </div>
+  </form> <br> 
+</section>
+<section class="getintouch">
+  <h1>Contact Us</h1>
+  <div>
+     <p>Email: musicschool@gmail.com</p>
+     <p>Phone: +254 700 123 456</p>
+      <p>Location: Mombasa, Kenya</p>
+
+      <p>
+        Visit our music school for the best experience in learning music
+        and get to be teached by the best music teachers and meet some of the best musician in the world.
+      </p>
+  </div>
+  
+        <form class="contact-form">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" rows="6" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+</section>
+</body>
+</html>
