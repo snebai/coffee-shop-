@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+          body{
+            background-color: #943f3f;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        form{
+            background: rgb(158, 144, 144);
+            padding: 30px;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        div{
+            margin-bottom: 15px;
+        }
+
+        label{
+            font-weight: bold;
+            color: #444;
+        }
+
+        input,
+        textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea{
+            resize: none;
+            height: 100px;
+        }
+
+        input:focus,
+        textarea:focus{
+            border-color: #007BFF;
+            outline: none;
+        }
+
+        .gender{
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .gender label{
+            font-weight: normal;
+        }
+
+        .gender input{
+            width: auto;
+            margin-right: 5px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background: #2a4e57;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #df6e05;
+        }
+    </style>
+    </head>
+    <body>
+        <form>
+
+            <h2>Application Form</h2>
+        <div>
+            <label for="Fname">First Name:</label> <br> <br>
+            <input type="text" placeholder="enter first name">
+        </div>
+        <div>
+            <label for="Lname">Last Name:</label> <br> <br>
+            <input type="text" placeholder="enter last name">
+        </div>
+        <div>
+            <label for="email">Email Address:</label> <br> <br>
+            <input type="text" placeholder="enter your email">
+        </div>
+        <div>
+            <label for="Contact">Phone Number:</label> <br> <br>
+            <input type="number" placeholder="enter your contact">
+        </div>
+        <div>
+            <label for="birth">Date Of Birth:</label> <br> <br>
+            <input type="date" placeholder="enter your birth date">
+        </div>
+            <div>
+                <label>Gender:</label> <br> <br>
+            <div>
+                <label>
+                    <input type="radio" name="gender">Male
+                </label>
+                <label>
+                    <input type="radio" name="gender">Female
+                </label>
+            </div>
+           
+            </div>
+    <div>
+        <label for="message">Why Should We Hire You?</label> <br> <br>
+        <textarea id="message" placeholder="Write your message..."></textarea> <br> <br>
+    </div>
+
+    <button>Submit Application</button>
+        </form>
+    </body>
+</html>
